@@ -19,6 +19,6 @@ Este painel utiliza exclusivamente o Supabase comercial. Nunca copiar para cá c
 
 ## Publicação
 
-O site será publicado como serviço estático independente no Render, ligado a este repositório. As variáveis `SUPABASE_URL` e `SUPABASE_PUBLISHABLE_KEY` serão configuradas no Render, não no Git.
+O site será publicado como serviço estático independente no Render, ligado a este repositório. As variáveis `VITE_SUPABASE_URL` e `VITE_SUPABASE_PUBLISHABLE_KEY` serão configuradas no Render, não no Git.
 
 O domínio definitivo será associado posteriormente, quando for adquirido.
