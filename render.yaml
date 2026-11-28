@@ -2,7 +2,6 @@ services:
   - type: web
     name: aguasumaila-commercial-panel
     runtime: static
-    plan: free
     branch: feature/commercial-panel-foundation
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
